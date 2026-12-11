@@ -1,0 +1,16 @@
+package colecoes;
+
+import java.util.HashSet;
+
+public class ConjuntoBaguncado {
+    public static void main(String[] args) {
+
+        HashSet conjunto = new HashSet();
+
+        conjunto.add (1.2);  // double -> Double
+        conjunto.add (true); // boolean -> Boolean
+        conjunto.add ("Teste");
+        conjunto.add (1);
+         conjunto.add ('x');
+    }
+}
